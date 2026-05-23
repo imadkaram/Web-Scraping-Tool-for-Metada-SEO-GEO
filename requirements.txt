@@ -1,0 +1,9 @@
+requests>=2.31.0
+cloudscraper>=1.2.71
+beautifulsoup4>=4.12.0
+fake-useragent>=1.5.1
+openpyxl>=3.1.2
+rich>=13.7.0
+tldextract>=5.1.1
+lxml>=5.2.0
+playwright>=1.40.0
